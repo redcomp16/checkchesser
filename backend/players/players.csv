@@ -1,9 +1,12 @@
 first_name,last_name,school,grade,uscf_id,official_rating,live_rating,delta_live_rating
+Ali,Abdul-Kareem,Boys Latin,10,33408465,0,0,0
 Sohail,Aji,Central,12,31482242,1803,1808,5
 Shivam,Amin,Central,12,31690179,1175,1175,1
 Jason,Andrew,Carver,12,30469300,1157,1157,22
 Ahmad,Anseer,Swenson,12,32658007,744,744,-4
+Mason,Barber,Palumbo,9,33386828,806,0,0
 Erich,Bitler,Bodine,12,32658020,365,365,87
+Charles,Briggs-Williams,FLC,9,33386780,0,0,0
 Montgomery,Brown,Carver,12,31536947,941,941,-14
 Samir,Bunn,Bodine,11,32711538,561,561,-31
 Kaiden,Calamese,Workshop,12,31705366,727,727,98
@@ -20,15 +23,19 @@ Eric,Dawson,Bodine,10,32885810,329,329,-9
 Parish,Delanie,Lincoln,10,32891402,0,100,100
 Daniel,Diggs,Masterman,12,30549417,818,818,0
 James,Ditoro,Lincoln,11,32891372,0,649,649
+Fiona,Dong,Swenson,9,33386850,101,0,0
 Jhonathan,Dubon-Arana,Northeast,12,32892243,0,1093,1093
+Oreoluwa,Ehinmode,Boys Latin,9,33408359,0,0,0
 Keyri,Estevez-Custodio,Lincoln,10,32891392,101,101,101
 Jaden,Evans-Esquival,Workshop,11,32891564,0,546,546
 Oliver,Fegel,Bodine,10,32711593,363,363,363
 Brandon,Fisher,Carver,12,30469312,1099,1099,-11
 Tuhmoz,Gilmore,Carver,10,31130572,835,835,85
+Iann,Gonzalez,Bodine,9,33386725,391,0,0
 Carter,Goodyear,New Foundations,12,32245677,770,770,67
 Erti,Goxhaj,New Foundations,12,31711010,857,857,50
 Jaden,Green,Washington,10,32885907,459,459,200
+Julianna,Griffy,Swenson,9,33386840,101,0,0
 Mehki,Hatchett,Workshop,12,31482168,208,208,-7
 Caspian,Haverkamp,SLA,10,32833976,730,730,-113
 Ali,Hawkes,Masterman,11,15777743,1485,1579,94
@@ -37,44 +44,56 @@ Allen,Huang,Northeast,12,31705464,1280,1280,1
 Thomas,Hylan,New Foundations,12,32251388,543,543,-46
 Jack,Jiang,Central,12,16727227,1501,1501,202
 Sam,Jiang,Swenson,11,32108823,899,899,-11
+Kevin,Jiang,Northeast,11,31700102,841,0,0
+Calvin,Jiarui Wang,Central,12,30757348,1911,1937,26
 Terrell,Johnson-Smith,Workshop,10,32891571,0,409,409
 Manni,Joseph,Lincoln,10,32891445,0,100,100
 Tim,Joyce,Carver,12,30469279,1100,1100,-17
+Micah,Joyner,Boys Latin,12,33408333,0,0,0
 Vrishab,Kaushik,Central,12,16580956,1200,1200,208
 Shakhzoda,Kholikulova,Washington,10,32658142,988,988,142
 Isadore,Kleinman,SLA,11,32891502,561,561,561
 Sophia,Kuan,Palumbo,12,16182355,954,954,-27
+Nate,Kuriloff,SLA,11,33408711,0,0,0
 Guanyang,Li,Washington,10,32885929,0,296,296
 Giberson,Lilliana,Lincoln,10,32891436,0,100,100
-Guerrero,Pion Limbert,Lincoln,11,32885952,0,448,448
 Kirby,Lin,Central,12,16798007,2014,2012,-2
 Qixin,Lin,Central,12,30757702,1802,1813,11
 Zaybrien,Lollie,Mastbaum,10,32833855,225,225,-284
 Amauris,Lopez,Lincoln,10,30959547,167,167,-33
 Terence,Lynch-Alexander,Masterman,10,30818746,402,402,73
 Jacky,Ma,Carver,10,32711887,818,818,61
+Quadir,Manning-Ruffin,Bodine,10,33408270,0,0,0
 Mabinti,Mansaray,Palumbo,11,16840095,1325,1325,-9
+Zadian,Martin,Mastbaum,10,30963186,298,0,0
 Dominic,Martinez,Swenson,11,32108834,617,617,45
 Jariel,Martinez,Swenson,12,32658285,683,683,-47
 Bryan,Martinez-Hernandez,Palumbo,11,31697174,1460,1424,-36
 Fredrick,Mccarty,Swenson,10,32891549,277,277,-43
 Bernadette,Mccourt,New Foundations,10,32891470,637,637,110
+Devon,Mclendon,Washington,11,33406013,0,0,0
+Joshua,Mercedes-Garcia,FLC,11,32109050,1376,0,0
 Darren,Milch,Central,12,16843885,1528,1528,2
 Joseph,Miller,New Foundations,12,32246328,657,657,-144
 Ahmed,Mohamed,New Foundations,12,32754585,1007,1007,1007
 Sameer,Mohammad,Washington,12,31685836,1741,1741,24
 Sabastian,Moura,Bodine,10,32711609,449,449,449
 Sheikh,Nabih Uddin,Carver,11,32246336,685,685,-2
+Jessica,Nguyen,FLC,11,31537109,411,0,0
 Even,Ni,Northeast,12,31705525,1392,1392,11
 Christopher,Nicas,Swenson,11,31705869,676,676,-3
+Joskar,Nunez Rodriguez,FLC,9,33405980,0,0,0
 Zahir,Owens,Boys Latin,10,32755788,0,100,100
 Jonah,Pachikara,Palumbo,12,30480152,704,704,8
 Tyrone,Parker,Washington,10,32658336,673,673,-72
+Anay,Patel,Northeast,9,31686430,205,0,0
+Guerrero,Pion Limbert,Lincoln,11,32885952,0,448,448
 Qua'Mair,Plummer,Boys Latin,11,32711818,101,101,101
 Maryam,Qasimi,SLA,11,32891534,711,711,711
 Johnfer,Quispe,Palumbo,12,17254482,1128,1128,16
 Sarvinoz,Rakhimdjanova,Swenson,11,32108796,106,106,-2
 Nelson,Ramirez,Northeast,12,32891465,0,871,871
+Carlos,Rionda,Swenson,9,33386832,301,0,0
 Elmer,Rodriguez,New Foundations,11,32246310,214,214,114
 Ewdi,Rosario,Central,12,30959867,1157,1157,34
 Jacob,Rosenbach,SLA,12,32749855,944,944,-80
@@ -85,17 +104,20 @@ Jonah,Schreiber,Central,12,32190895,671,671,-79
 Brett,Schubert,Swenson,11,32108806,516,516,13
 Timur,Shomurodov,Washington,12,32711944,1659,1668,9
 Luis,Sosa,Swenson,10,32891559,0,328,328
+Harry,Speech,SLA,12,15904193,578,0,0
 Arianna,Stallworth,Bodine,12,32711556,0,266,266
+Noah,Steckel,Masterman,9,30703607,1662,0,0
 Alex,Tang,Palumbo,10,31481792,915,915,-2
+Deyon,Thomas,Boys Latin,9,33408449,0,0,0
 Calvin,Thomas-Cubero,Boys Latin,11,32711624,511,511,511
 Brandon,Tran,Palumbo,12,30512382,1634,1634,-37
 Christopher,Vasquez-Reyes,Boys Latin,11,32754668,0,382,382
 Nafiys,Walters,Boys Latin,12,32885835,0,608,608
-Calvin,Jiarui Wang,Central,12,30757348,1911,1937,26
 Rowe,Weber,Bodine,12,32711579,495,495,495
 Yehuda,Weinmartin,SLA,11,32658427,1080,1080,35
 Owen,Wharton,Carver,12,17172035,632,632,-2
 Bryan,Widjaja,Palumbo,12,30476629,818,818,-5
+Jamahd,Williams,Boys Latin,12,33408473,0,0,0
 Justin,Wu,Washington,10,32658438,784,784,6
 Pinshuai,Xie,Northeast,10,32711999,724,724,-37
 Alston,Yan,Washington,12,31686374,763,763,-10
@@ -103,5 +125,7 @@ Nina,Yang,Palumbo,10,32127064,1122,0,-28
 Shydir,Yates,Mastbaum,12,31705655,826,0,51
 Eric,Yeung,Masterman,12,30868847,1735,1735,21
 Ethan,Yeung,Masterman,10,32026657,970,970,11
+Gary,Zeng,FLC,10,33385463,648,0,0
 Anson,Zhang,Masterman,11,32190285,1199,1199,33
 Yuxuan,Zhang,SLA,11,32891514,543,543,543
+Evan,Zheng,Palumbo,9,32127077,1149,0,0
